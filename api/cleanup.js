@@ -3,8 +3,8 @@
 // Pulisce i post "vecchi" in base alle variabili ambiente.
 //
 // Env:
-//   GITHUB_OWNER        (es. "Mobrius")
-//   GITHUB_REPO         (es. "ephemeral-social-test")
+//   GITHUB_OWNER        (example: "your-username")
+//   GITHUB_REPO         (example: "your-issues-repo")
 //   GITHUB_TOKEN        (token con permesso "public_repo")
 //   CLEAN               = "OFF" / "ON"            (default "ON")
 //   CLEAN_MODE          = "CLOSE" / "DELETE"      (default "CLOSE")
@@ -15,8 +15,8 @@
 //   DELETE -> "scrub" + chiusura: svuota testo, marca come expired, chiude.
 //
 
-const OWNER = process.env.GITHUB_OWNER || "Mobrius";
-const REPO = process.env.GITHUB_REPO || "ephemeral-social-test";
+const OWNER = process.env.GITHUB_OWNER;
+const REPO = process.env.GITHUB_REPO;
 const TOKEN = process.env.GITHUB_TOKEN;
 
 const CLEAN = (process.env.CLEAN || "ON").toUpperCase();

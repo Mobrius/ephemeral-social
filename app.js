@@ -1,7 +1,7 @@
 // ====== CONFIGURAZIONE ======
 // Cambia questi valori con i tuoi
-const GITHUB_OWNER = "Mobrius";
-const GITHUB_REPO = "ephemeral-social-test"; // o il nome del repo
+const GITHUB_OWNER = "YOUR_GITHUB_USERNAME"; 
+const GITHUB_REPO = "YOUR_REPOSITORY_NAME"; 
 const MAX_POSTS_CLIENT = 50; // quanti post mostrare al massimo nel feed
 
 // ====== CLEANUP CLIENT-SIDE THROTTLING ======
