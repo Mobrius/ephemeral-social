@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ephemeral Social – Open Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ephemeral Social – an ephemeral, open source and forkable mini social, based on GitHub Issues.">
+
+  <!-- Tema base -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Skin militare: override quando body ha class="military" -->
+  <link rel="stylesheet" href="style-military.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="es-header">
+    <div class="es-header-left">
+      <div class="es-logo-circle">ES</div>
+      <div>
+        <h1>Ephemeral Social</h1>
+        <p class="es-subtitle">Open Edition</p>
+      </div>
+    </div>
+
+    <span id="authorIdBadge" class="es-feed-info"></span>
+
+    <div class="es-header-right">
+      <!-- Bottone per cambio tema -->
+      <button id="themeToggleBtn" class="es-btn">Classic</button>
+      <button id="newPostBtn" class="es-btn es-btn-primary">+ New Post</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="es-main">
+    <!-- LEFT COLUMN → ONLY INTERESTS -->
+    <section class="es-column es-column-left">
+      <h2>Your interests</h2>
+      <p class="es-help-text">
+        Select the topics you're interested in: the feed will be sorted
+        according to these preferences (only in your browser).
+      </p>
+
+      <div id="interestsChips" class="es-chips"></div>
+    </section>
+
+    <!-- RIGHT COLUMN → FEED -->
+    <section class="es-column es-column-right">
+      <div class="es-feed-header">
+        <h2>Live feed</h2>
+        <span id="feedInfo" class="es-feed-info"></span>
+      </div>
+
+      <div id="feed" class="es-feed"></div>
+    </section>
+  </main>
+
+  <!-- COMPOSER OVERLAY (hidden by default) -->
+  <div id="composerOverlay" class="es-composer-overlay es-hidden">
+    <div class="es-composer">
+      <div class="es-composer-header">
+        <h2>New post</h2>
+        <button id="closeComposerBtn" class="es-icon-btn" aria-label="Close composer">×</button>
+      </div>
+
+      <p class="es-help-text">
+        Write a short thought. Older posts will gradually be hidden/removed. No content lasts forever.
+      </p>
+
+      <div class="es-form-group">
+        <label for="postTitle">Title</label>
+        <input id="postTitle" type="text" maxlength="80" placeholder="Short title..." />
+      </div>
+
+      <div class="es-form-group">
+        <label for="postBody">Text</label>
+        <textarea id="postBody" rows="4" placeholder="What's on your mind?"></textarea>
+      </div>
+
+      <div class="es-form-group">
+        <label for="postTags">Tags (comma separated, optional)</label>
+        <input id="postTags" type="text" placeholder="ai, freedom, school" />
+      </div>
+
+      <div class="es-composer-footer">
+        <div id="publishStatus" class="es-status"></div>
+        <button id="publishBtn" class="es-btn es-btn-primary">Publish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING BUTTONS FOR MOBILE -->
+  <button id="fabNewPost" class="es-fab">+</button>
+  <button id="fabRefresh" class="es-fab es-fab-small">↻</button>
+
+  <!-- FOOTER -->
+  <footer class="es-footer">
+    <span>
+      Powered by <strong>Ephemeral Social – Open Edition</strong>.
+    </span>
+
+    <span>
+      Want a <strong>custom-branded instance</strong> for your community?
+      Contact: <a href="https://github.com/Mobrius/ephemeral-social/discussions">Github discussions</a>
+    </span>
+
+    <span>
+      Code:
+      <a href="https://github.com/Mobrius/ephemeral-social"
+         target="_blank" rel="noreferrer">
+        GitHub repo
+      </a>
+    </span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
